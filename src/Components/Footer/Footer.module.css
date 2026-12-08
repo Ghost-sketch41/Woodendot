@@ -1,0 +1,70 @@
+.footer_wrapper {
+    background-color: #e9e9e9;
+}
+
+.footer_top {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    text-align: center;
+}
+.footer_top h2 {
+    font-size: 21px;
+    font-weight: 400;
+    line-height: 21px;
+    color: #000;
+    margin-bottom: 45px;
+}
+.footer_top p {
+    margin-bottom: 13px;
+}
+.footer_top a {
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 20px;
+    color: #000;
+}
+.footer_top a:hover {
+    color: #bc1414;
+}
+.footer_top text {
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 27.9px;
+    color: #000;
+}
+.footer_top button {
+    background-color: #fff;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 15px;
+    color: #000;
+    padding: 5px 40px;
+    margin-bottom: 30px;
+    cursor: pointer;
+}
+
+.footer_bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+.footer_bottom .copy {
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 22.3px;
+    color: #000;
+}
+.footer_bottom img {
+    margin-right: 8px;
+}
+.footer_bottom a {
+    font-size: 11px;
+    font-weight: 400;
+    line-height: 22.3px;
+    color: #000;
+    margin-right: 12px;
+}
+.footer_bottom a:hover {
+    color: #bc1414;
+}

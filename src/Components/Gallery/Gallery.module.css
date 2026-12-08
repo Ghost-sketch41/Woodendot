@@ -1,0 +1,38 @@
+.gallery_wrapper {
+    padding-top: 520px;
+}
+
+.gallery_content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.gallery_left {
+    display: flex;
+    align-items: center;
+}
+
+.gallery_item {
+    display: flex;
+    align-items: center;
+    padding: 10px 40px;
+}
+.gallery_item p {
+    font-family: 'Roboto', sans-serif;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 32.8px;
+    letter-spacing: 0.2px;
+    color: #000;
+    margin-left: 36px;
+}
+
+.gallery_right p {
+    font-family: 'Roboto', sans-serif;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 23.8px;
+    letter-spacing: 0.2px;
+    color: #000;
+}
